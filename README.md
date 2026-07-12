@@ -1,16 +1,80 @@
-## Hi there 👋
+# Hi there 👋, I'm Md. Tauhidul Islam
 
-<!--
-**Tauhid062/Tauhid062** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💻 Software Engineering Student
 
-Here are some ideas to get you started:
+I'm a passionate Software Engineering student from Bangladesh, interested in Backend Development, Artificial Intelligence, Machine Learning, and IoT.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Currently Learning
+
+- Django
+- Python
+- Machine Learning
+- Deep Learning
+- Java
+- SQL
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
+- Python
+- Java
+- C
+- JavaScript
+
+### Frontend
+- HTML
+- CSS
+- Bootstrap
+
+### Backend
+- Django
+- REST API
+
+### Database
+- MySQL
+- SQLite
+
+### Tools
+- Git
+- GitHub
+- VS Code
+- Postman
+
+---
+
+## 📌 Featured Projects
+
+### 🎓 Campus Lost & Found Portal
+A full-stack Django web application for managing lost and found items in a university.
+
+### 📅 University Routine Automation
+An automated timetable generation system using Python and Google OR-Tools.
+
+### 🤖 Machine Learning Projects
+Classification and prediction models using Scikit-learn.
+
+---
+
+## 📊 GitHub Stats
+
+![Stats](https://github-readme-stats.vercel.app/api?username=Tauhid062&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Tauhid062&layout=compact&theme=tokyonight)
+
+![Streak](https://streak-stats.demolab.com?user=Tauhid062&theme=tokyonight)
+
+---
+
+## 📫 Connect With Me
+
+- 📧 Email: itauhid619@gmail.com
+- 💼 LinkedIn: [your-linkedin-link](https://www.linkedin.com/in/md-tauhidul-islam-800685420/)
+- 🌐 Portfolio: [Coming Soon](https://sites.google.com/diu.edu.bd/tauhidul-portfolio?usp=sharing)
+
+---
+
+⭐ Thanks for visiting my profile!
