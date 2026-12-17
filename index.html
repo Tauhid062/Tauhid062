@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080b1b">
+<title>Space Defender | Tauhid062</title>
+<style>
+:root{color-scheme:dark;--cyan:#55d6ff;--violet:#9b7bff}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(ellipse at top,#18204a 0,#080b1b 58%);font-family:system-ui,Segoe UI,sans-serif;color:#eef3ff;padding:20px}
+main{width:min(94vw,760px);text-align:center}
+h1{letter-spacing:.14em;font-size:clamp(1.5rem,5vw,2.5rem);margin:0 0 6px;text-shadow:0 0 18px #55d6ff88}
+p{color:#aeb9d8;margin:8px 0 16px}
+.hud{display:flex;justify-content:space-between;gap:12px;margin:10px 0;color:var(--cyan);font-weight:700}
+canvas{width:100%;height:auto;display:block;background:#050817;border:1px solid #4d64b8;border-radius:14px;box-shadow:0 0 35px #4e5dff30;touch-action:none}
+.controls{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:14px}
+button{border:1px solid #6174d9;background:linear-gradient(135deg,#19265b,#34246b);color:white;padding:11px 20px;border-radius:10px;font-weight:700;cursor:pointer}
+button:active{transform:scale(.97)}
+.hint{font-size:.88rem}
+a{color:var(--cyan)}
+</style>
+</head>
+<body>
+<main>
+<h1>SPACE DEFENDER</h1>
+<p>A mini arcade game by <strong>Tauhid062</strong></p>
+<div class="hud"><span>SCORE: <b id="score">0</b></span><span>❤️ LIVES: <b id="lives">3</b></span><span>LEVEL: <b id="level">1</b></span></div>
+<canvas id="game" width="720" height="480" aria-label="Space shooter game"></canvas>
+<div class="controls">
+<button id="start">START / RESTART</button>
+<button id="left">◀ LEFT</button>
+<button id="fire">FIRE ✦</button>
+<button id="right">RIGHT ▶</button>
+</div>
+<p class="hint">Keyboard: ← → or A / D to move · Space to shoot · Enter to start<br>Mobile: hold the on-screen buttons.</p>
+<p><a href="https://github.com/Tauhid062">← Back to GitHub profile</a></p>
+</main>
+<script>
+(() => {
+const c=document.getElementById('game'),ctx=c.getContext('2d');
+const $=id=>document.getElementById(id);
+let player,shots,enemies,stars,score,lives,level,running,over,keys={},last=0,spawn=0;
+function reset(){
+ player={x:360,y:430,w:34,h:28,speed:5};shots=[];enemies=[];score=0;lives=3;level=1;running=true;over=false;spawn=0;
+ stars=Array.from({length:90},()=>({x:Math.random()*720,y:Math.random()*480,s:Math.random()*2+.5,v:Math.random()*1.4+.3}));
+ updateHud();
+}
+function updateHud(){$('score').textContent=score;$('lives').textContent=lives;$('level').textContent=level}
+function shoot(){if(running&&!over&&shots.length<8)shots.push({x:player.x,y:player.y-18,v:8})}
+function drawShip(x,y){
+ ctx.save();ctx.translate(x,y);ctx.fillStyle='#55d6ff';ctx.shadowColor='#55d6ff';ctx.shadowBlur=18;
+ ctx.beginPath();ctx.moveTo(0,-20);ctx.lineTo(17,13);ctx.lineTo(5,8);ctx.lineTo(0,14);ctx.lineTo(-5,8);ctx.lineTo(-17,13);ctx.closePath();ctx.fill();
+ ctx.fillStyle='#fff';ctx.fillRect(-3,-3,6,12);ctx.restore();
+}
+function drawEnemy(e){
+ ctx.save();ctx.translate(e.x,e.y);ctx.fillStyle='#ff5e9c';ctx.shadowColor='#ff3d8d';ctx.shadowBlur=14;
+ ctx.beginPath();ctx.moveTo(-15,-8);ctx.lineTo(-7,-15);ctx.lineTo(7,-15);ctx.lineTo(15,-8);ctx.lineTo(11,10);ctx.lineTo(0,15);ctx.lineTo(-11,10);ctx.closePath();ctx.fill();
+ ctx.fillStyle='#fff';ctx.fillRect(-8,-3,5,4);ctx.fillRect(3,-3,5,4);ctx.restore();
+}
+function endGame(){
+ running=false;over=true;ctx.fillStyle='#050817bb';ctx.fillRect(0,0,720,480);
+ ctx.textAlign='center';ctx.fillStyle='#fff';ctx.font='bold 42px system-ui';ctx.fillText('MISSION OVER',360,215);
+ ctx.font='22px system-ui';ctx.fillStyle='#55d6ff';ctx.fillText('Final score: '+score,360,255);
+ ctx.font='16px system-ui';ctx.fillStyle='#c6cce8';ctx.fillText('Press START / RESTART to play again',360,292);
+}
+function frame(t){
+ const dt=Math.min((t-last)/16.67||1,2);last=t;
+ ctx.clearRect(0,0,720,480);
+ const g=ctx.createLinearGradient(0,0,0,480);g.addColorStop(0,'#080d27');g.addColorStop(1,'#09051b');ctx.fillStyle=g;ctx.fillRect(0,0,720,480);
+ for(const s of stars){s.y+=s.v*dt;if(s.y>480){s.y=0;s.x=Math.random()*720}ctx.fillStyle=`rgba(160,190,255,${.35+s.s/4})`;ctx.fillRect(s.x,s.y,s.s,s.s)}
+ if(running&&!over){
+  if(keys.ArrowLeft||keys.a)player.x-=player.speed*dt;
+  if(keys.ArrowRight||keys.d)player.x+=player.speed*dt;
+  player.x=Math.max(22,Math.min(698,player.x));
+  if(keys.Space&&t-(keys.lastShot||0)>230){shoot();keys.lastShot=t}
+  spawn+=dt;
+  if(spawn>Math.max(22, sixty()-level*2)){enemies.push({x:25+Math.random()*670,y:-20,v:1.3+level*.22});spawn=0}
+  shots.forEach(s=>s.y-=s.v*dt);shots=shots.filter(s=>s.y>-10);
+  enemies.forEach(e=>e.y+=e.v*dt);
+  for(let i=enemies.length-1;i>=0;i--){
+   const e=enemies[i];
+   if(Math.abs(e.x-player.x)<25&&Math.abs(e.y-player.y)<25){enemies.splice(i,1);lives--;updateHud();if(lives<=0)endGame();continue}
+   if(e.y>490){enemies.splice(i,1);lives--;updateHud();if(lives<=0)endGame();continue}
+   for(let j=shots.length-1;j>=0;j--){const s=shots[j];if(Math.abs(s.x-e.x)<19&&Math.abs(s.y-e.y)<19){enemies.splice(i,1);shots.splice(j,1);score+=10;level=1+Math.floor(score/100);updateHud();break}}
+  }
+ }
+ shots.forEach(s=>{ctx.fillStyle='#8df5ff';ctx.shadowColor='#55d6ff';ctx.shadowBlur=12;ctx.fillRect(s.x-2,s.y-9,4,15);ctx.shadowBlur=0});
+ enemies.forEach(drawEnemy);if(player)drawShip(player.x,player.y);
+ if(!running&&!over){ctx.textAlign='center';ctx.fillStyle='#fff';ctx.font='bold 30px system-ui';ctx.fillText('SPACE DEFENDER',360,215);ctx.font='18px system-ui';ctx.fillStyle='#9fb5ff';ctx.fillText('Press START or ENTER to begin',360,255)}
+ requestAnimationFrame(frame);
+}
+function sixty(){return 60}
+document.addEventListener('keydown',e=>{if(['ArrowLeft','ArrowRight',' ','Enter'].includes(e.key))e.preventDefault();if(e.key==='Enter'&&!running)reset();keys[e.key===' '?'Space':e.key]=true});
+document.addEventListener('keyup',e=>{keys[e.key===' '?'Space':e.key]=false});
+$('start').onclick=reset;
+function hold(id,key){const b=$(id);b.addEventListener('pointerdown',e=>{e.preventDefault();keys[key]=true});['pointerup','pointerleave','pointercancel'].forEach(ev=>b.addEventListener(ev,()=>keys[key]=false))}
+hold('left','ArrowLeft');hold('right','ArrowRight');$('fire').addEventListener('pointerdown',e=>{e.preventDefault();shoot()});
+reset();running=false;requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
