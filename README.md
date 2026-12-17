@@ -1,92 +1,108 @@
-# Hi, I'm Md. Tauhidul Islam <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
-
-**Software Engineering student** from Bangladesh, building practical full-stack applications and exploring Artificial Intelligence, Machine Learning, and IoT.
-
-[![GitHub followers](https://img.shields.io/github/followers/Tauhid062?style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=2f81f7)](https://github.com/Tauhid062?tab=followers)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Md._Tauhidul_Islam-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-tauhidul-islam-800685420/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2EA44F?style=for-the-badge&logo=google-chrome&logoColor=white)](https://sites.google.com/diu.edu.bd/tauhidul-portfolio?usp=sharing)
-
----
-
-## 👨‍💻 About me
-
-- 🎓 Software Engineering student at Daffodil International University
-- 🌱 Currently learning Django, Python, Machine Learning, Deep Learning, Java, SQL, and IoT
-- 🚀 Interested in backend development, AI/ML, and reliable real-world web applications
-- 🤝 Open to learning, collaboration, internships, and software engineering opportunities
-
----
-
-## 🚀 Featured project
-
-### 🎓 Campus Lost & Found Portal
-
-A full-stack web application that helps students report lost items, post found items,
-and search listings through a role-based interface for users and administrators.
-
-- **Repository:** [View source](https://github.com/Tauhid062/Web-Application-Lost-and-Found-Portal)
-- **Stack:** React, Node.js, Express, SQLite
-- **Features:** Role-based authentication, lost/found listings, item search, and admin management
-
----
-
-## 🧠 What I'm working on
-
-- 🕸️ Backend APIs and database-backed Django applications
-- 📊 Machine learning classification and prediction models
-- 📅 University routine automation with Python
-- 🔌 IoT experiments and connected devices
-
----
-
-## 🛠️ Tech stack
-
-### Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-### Web development
-
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-
-### Data and tools
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/scikit_learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-
----
-
-## 📊 GitHub activity
-
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Tauhid062&show_icons=true&hide_border=true&count_private=true&theme=transparent&title_color=2f81f7&icon_color=2f81f7" alt="Tauhidul Islam's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tauhid062&layout=compact&hide_border=true&theme=transparent&title_color=2f81f7" alt="Tauhidul Islam's top languages" />
+<img src="assets/profile-banner.png" width="100%" alt="Futuristic blue and purple developer banner">
 
-<img width="95%" src="https://streak-stats.demolab.com?user=Tauhid062&hide_border=true&theme=transparent&ring=2f81f7&fire=2f81f7&currStreakLabel=2f81f7" alt="Tauhidul Islam's GitHub streak" />
+<br>
+
+# ＭＤ. ＴＡＵＨＩＤＵＬ ＩＳＬＡＭ
+
+### `Software Engineering Student` · `AI/ML Enthusiast` · `Developer`
+
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=700&color=55D6FF&center=true&vCenter=true&width=650&lines=Building+useful+things+with+code;Exploring+Artificial+Intelligence+%26+ML;Learning+to+build+reliable+software;Turning+ideas+into+real-world+projects" alt="Typing SVG">
+</p>
+
+<a href="https://github.com/Tauhid062">
+  <img src="https://img.shields.io/badge/GitHub-Tauhid062-111827?style=for-the-badge&logo=github&logoColor=white">
+</a>
+<a href="mailto:itauhid619@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-0A9396?style=for-the-badge&logo=gmail&logoColor=white">
+</a>
+<a href="https://www.linkedin.com/in/md-tauhidul-islam-800685420">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+</a>
 
 </div>
 
 ---
 
-## 📫 Let's connect
+## `01 / ABOUT ME`
+
+- 🎓 Software Engineering student at **Daffodil International University**, Bangladesh.
+- 💻 Interested in backend development, full-stack applications, and software engineering.
+- 🧠 Exploring **Artificial Intelligence, Machine Learning, and Deep Learning**.
+- ⚙️ Learning how to build reliable applications and work with Linux, DevOps, and cloud technologies.
+- 🔬 Interested in practical research and solving real-world problems with technology.
+- 🤝 Open to collaboration, learning opportunities, and internships.
+
+## `02 / TECH STACK`
+
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,java,cpp,js,html,css&theme=dark" alt="Programming languages">
+
+**Frameworks & Tools**
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,django,mysql,sqlite,git,github,linux,docker,vscode&theme=dark" alt="Frameworks and tools">
+
+</div>
+
+## `03 / FEATURED PROJECTS`
+
+### 🎓 Campus Lost & Found Portal
+A full-stack platform for students to report lost items, publish found-item listings, and search submissions, with role-based access and administrator management.
+
+`React` `Node.js` `Express` `SQLite`
+
+### 🌊 Prohori — River Sentinel
+An IoT-focused concept for monitoring river conditions and identifying floating waste, combining an embedded device with a data dashboard.
+
+`ESP32` `IoT` `Python` `Dashboard`
+
+### 📅 University Routine Generator
+A constraint-based timetable generation project designed to automate university scheduling and reduce manual conflicts.
+
+`Python` `OR-Tools` `FastAPI` `SQLite`
+
+> Pin your strongest repositories on your GitHub profile so visitors can open the source code easily.
+
+## `04 / PLAY A MINI GAME`
+
+<div align="center">
+
+### 🚀 SPACE DEFENDER
+
+A tiny arcade game built with HTML, CSS, and JavaScript. Move, dodge, and shoot!
+
+[![Play Space Defender](https://img.shields.io/badge/▶%20PLAY%20THE%20GAME-SPACE%20DEFENDER-6C5CE7?style=for-the-badge&logo=github)](https://Tauhid062.github.io/Tauhid062/game/)
+
+<sub>Open the game in your browser. Use ← → or A / D to move, and Space to shoot.</sub>
+
+</div>
+
+## `05 / GITHUB METRICS`
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Tauhid062&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&bg_color=0D1117" alt="GitHub statistics">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tauhid062&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1117" alt="Top languages">
+
+<img src="https://streak-stats.demolab.com?user=Tauhid062&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub contribution streak">
+
+</div>
+
+## `06 / LET'S CONNECT`
 
 - 📧 **Email:** [itauhid619@gmail.com](mailto:itauhid619@gmail.com)
-- 💼 **LinkedIn:** [Md. Tauhidul Islam](https://www.linkedin.com/in/md-tauhidul-islam-800685420/)
-- 🌐 **Portfolio:** [View portfolio](https://sites.google.com/diu.edu.bd/tauhidul-portfolio?usp=sharing)
+- 💼 **LinkedIn:** [Md. Tauhidul Islam](https://www.linkedin.com/in/md-tauhidul-islam-800685420)
+- 🌐 **Portfolio:** [Visit my portfolio](https://sites.google.com/diu.edu.bd/tauhidul-portfolio?usp=sharing)
 
-⭐ **Thanks for visiting my profile!**
+<div align="center">
+
+### ✦ Thanks for visiting my profile ✦
+
+<img src="https://komarev.com/ghpvc/?username=Tauhid062&style=for-the-badge&color=6C5CE7" alt="Profile views">
+
+</div>
